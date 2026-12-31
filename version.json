@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  12,
-    "latestVersionName":  "1.2.0",
-    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.0-b12/driveos-v1.2.0-b12.apk",
-    "releaseNotes":  "1. 導航卡片重構為極簡車機儀表卡片：大字即時 GPS 車速 (km/h)、進行中導航通知橫幅、高德/Google Maps 快捷啟動鍵\n2. 移除 osmdroid 地圖依賴，大幅減輕舊機記憶體與電量負擔",
+    "latestVersionCode":  13,
+    "latestVersionName":  "1.2.1",
+    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.1-b13/driveos-v1.2.1-b13.apk",
+    "releaseNotes":  "修復 Android 5.0–6.0.1 OTA 安裝時「解析軟體時出現問題」（改下載至 externalFilesDir/Download 並加入 APK 檔案大小與 PK 檔頭驗證）",
     "forceUpdate":  false,
-    "updatedAt":  "2026-12-31T18:05:33.8198983Z"
+    "updatedAt":  "2026-12-31T18:09:11.5233469Z"
 }
