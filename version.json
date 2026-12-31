@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  15,
-    "latestVersionName":  "1.2.3",
-    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.3-b15/driveos-v1.2.3-b15.apk",
-    "releaseNotes":  "OTA 更新對話框新增「不再提示此版本」選項（忽略記錄存於 SharedPreferences，手動檢查更新不受影響）",
+    "latestVersionCode":  17,
+    "latestVersionName":  "1.2.4",
+    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.4-b17/driveos-v1.2.4-b17.apk",
+    "releaseNotes":  "新增「應用程式畫中畫（App PiP）」小工具（支援 Freeform 小窗座標啟動、Android 6.0.1 優雅降級啟動卡片與內嵌 WebView 畫中畫）及懸浮窗權限設定入口",
     "forceUpdate":  false,
-    "updatedAt":  "2026-12-31T18:16:35.6545129Z"
+    "updatedAt":  "2026-12-31T19:21:40.7515519Z"
 }
