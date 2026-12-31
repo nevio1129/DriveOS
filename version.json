@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  14,
-    "latestVersionName":  "1.2.2",
-    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.2-b14/driveos-v1.2.2-b14.apk",
-    "releaseNotes":  "優化媒體播放小工具 2×1（及矮橫向比例）響應式排版，改為左資訊右控制單行佈局並強制控制按鈕保持正圓形不壓扁",
+    "latestVersionCode":  15,
+    "latestVersionName":  "1.2.3",
+    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.3-b15/driveos-v1.2.3-b15.apk",
+    "releaseNotes":  "OTA 更新對話框新增「不再提示此版本」選項（忽略記錄存於 SharedPreferences，手動檢查更新不受影響）",
     "forceUpdate":  false,
-    "updatedAt":  "2026-12-31T18:13:03.1312515Z"
+    "updatedAt":  "2026-12-31T18:16:35.6545129Z"
 }
