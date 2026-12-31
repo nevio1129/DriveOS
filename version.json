@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  8,
-    "latestVersionName":  "1.0.7",
-    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.0.7-b8/driveos-v1.0.7-b8.apk",
-    "releaseNotes":  "1. 修復橫屏模式下 OTA 更新對話框高度過大導致按鈕被擠出螢幕的問題\n2. 改為三段式佈局：固定標題列、可捲動內容區、永遠可見的底部按鈕列\n3. 橫屏模式自動套用緊湊間距與較寬對話框比例",
+    "latestVersionCode":  9,
+    "latestVersionName":  "1.0.8",
+    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.0.8-b9/driveos-v1.0.8-b9.apk",
+    "releaseNotes":  "1. 移除 ota_root_cas.pem 註解行並改為逐塊解析，修復 Android 5.0–7.0 檢查更新與下載時的 CertPathValidatorException\n2. 合併系統與新版根憑證（ISRG Root X1/X2、GTS Root R1）至單一 KeyStore 信任庫\n3. 擴大相容範圍至 API 21–24",
     "forceUpdate":  false,
-    "updatedAt":  "2026-12-31T17:45:33.1047856Z"
+    "updatedAt":  "2026-12-31T17:50:50.8714038Z"
 }
