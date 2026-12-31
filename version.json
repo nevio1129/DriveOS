@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  6,
-    "latestVersionName":  "1.0.5",
-    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.0.5-b6/driveos-v1.0.5-b6.apk",
-    "releaseNotes":  "1. 新增自訂 LauncherAppWidgetHostView，支援第三方系統小工具長按 500ms 進入編輯模式（滑動自動取消）\n2. 內建卡片加上支援移動取消的 500ms 原地長按偵測（不再被子元件吞掉）\n3. 補齊小工具載入與 App 啟動的 Log.e 錯誤紀錄",
+    "latestVersionCode":  7,
+    "latestVersionName":  "1.0.6",
+    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.0.6-b7/driveos-v1.0.6-b7.apk",
+    "releaseNotes":  "1. 修復 Android 5.0–6.0.1 OTA 下載 SSL 憑證錯誤（內建 ISRG Root X1/X2 與 GTS Root R1）\n2. 強制啟用 TLS 1.2 並手動跟隨 GitHub 跨網域 HTTPS 302 重定向",
     "forceUpdate":  false,
-    "updatedAt":  "2026-12-31T17:40:02.5769243Z"
+    "updatedAt":  "2026-12-31T17:44:07.8519993Z"
 }
