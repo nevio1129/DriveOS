@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  10,
-    "latestVersionName":  "1.0.9",
-    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.0.9-b10/driveos-v1.0.9-b10.apk",
-    "releaseNotes":  "修復 OTA 檢查更新時於 responseCode 之後才呼叫 setRequestProperty(Cache-Control) 導致的 Cannot set request property after connection is made 錯誤",
+    "latestVersionCode":  11,
+    "latestVersionName":  "1.1.0",
+    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.1.0-b11/driveos-v1.1.0-b11.apk",
+    "releaseNotes":  "1. 修復 Android 5.0–7.0 地圖圖磚 SSL 憑證問題（全域套用 LegacyTlsSocketFactory 並補齊 GlobalSign Root R46）\n2. 移除地圖假路線，新增 Log.e(MapTile) 診斷與 MAPNIK 暗色自動備援\n3. 新增免費免 API Key 天氣小工具（Open-Meteo、預設澳門座標、SharedPreferences 快取）",
     "forceUpdate":  false,
-    "updatedAt":  "2026-12-31T17:56:08.3519497Z"
+    "updatedAt":  "2026-12-31T17:59:29.6922466Z"
 }
