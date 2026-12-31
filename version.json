@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  13,
-    "latestVersionName":  "1.2.1",
-    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.1-b13/driveos-v1.2.1-b13.apk",
-    "releaseNotes":  "修復 Android 5.0–6.0.1 OTA 安裝時「解析軟體時出現問題」（改下載至 externalFilesDir/Download 並加入 APK 檔案大小與 PK 檔頭驗證）",
+    "latestVersionCode":  14,
+    "latestVersionName":  "1.2.2",
+    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.2-b14/driveos-v1.2.2-b14.apk",
+    "releaseNotes":  "優化媒體播放小工具 2×1（及矮橫向比例）響應式排版，改為左資訊右控制單行佈局並強制控制按鈕保持正圓形不壓扁",
     "forceUpdate":  false,
-    "updatedAt":  "2026-12-31T18:09:11.5233469Z"
+    "updatedAt":  "2026-12-31T18:13:03.1312515Z"
 }
