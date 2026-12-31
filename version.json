@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  11,
-    "latestVersionName":  "1.1.0",
-    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.1.0-b11/driveos-v1.1.0-b11.apk",
-    "releaseNotes":  "1. 修復 Android 5.0–7.0 地圖圖磚 SSL 憑證問題（全域套用 LegacyTlsSocketFactory 並補齊 GlobalSign Root R46）\n2. 移除地圖假路線，新增 Log.e(MapTile) 診斷與 MAPNIK 暗色自動備援\n3. 新增免費免 API Key 天氣小工具（Open-Meteo、預設澳門座標、SharedPreferences 快取）",
+    "latestVersionCode":  12,
+    "latestVersionName":  "1.2.0",
+    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.0-b12/driveos-v1.2.0-b12.apk",
+    "releaseNotes":  "1. 導航卡片重構為極簡車機儀表卡片：大字即時 GPS 車速 (km/h)、進行中導航通知橫幅、高德/Google Maps 快捷啟動鍵\n2. 移除 osmdroid 地圖依賴，大幅減輕舊機記憶體與電量負擔",
     "forceUpdate":  false,
-    "updatedAt":  "2026-12-31T17:59:29.6922466Z"
+    "updatedAt":  "2026-12-31T18:05:33.8198983Z"
 }
