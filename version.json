@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  17,
-    "latestVersionName":  "1.2.4",
-    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.4-b17/driveos-v1.2.4-b17.apk",
-    "releaseNotes":  "新增「應用程式畫中畫（App PiP）」小工具（支援 Freeform 小窗座標啟動、Android 6.0.1 優雅降級啟動卡片與內嵌 WebView 畫中畫）及懸浮窗權限設定入口",
+    "latestVersionCode":  19,
+    "latestVersionName":  "1.2.5",
+    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.5-b19/driveos-v1.2.5-b19.apk",
+    "releaseNotes":  "修復直屏編輯模式頂部工具列擠出螢幕、新增編輯模式復原（Undo）、修正 HorizontalPager 頁面間隔、優化 S 1×1 與橫屏新增選單排版、移除 CarPlay/Android Auto 已綁定文字",
     "forceUpdate":  false,
-    "updatedAt":  "2026-12-31T19:21:40.7515519Z"
+    "updatedAt":  "2027-01-01T08:38:57.0785283Z"
 }
