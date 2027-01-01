@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  20,
-    "latestVersionName":  "1.2.6",
-    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.6-b20/driveos-v1.2.6-b20.apk",
-    "releaseNotes":  "優化 App 畫中畫小工具：不再靜默降級全屏、明確顯示 Android 6.0.1 原生小窗限制並引導改用 WebView 畫中畫、新增預設網頁選項（地圖/天氣雷達/搜尋）與縮放支援",
+    "latestVersionCode":  21,
+    "latestVersionName":  "1.2.7",
+    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.7-b21/driveos-v1.2.7-b21.apk",
+    "releaseNotes":  "修復 WebView 畫中畫小工具滑動時誤觸 HorizontalPager 翻頁的問題（加入 requestDisallowInterceptTouchEvent 防攔截與頂部互動鎖定開關）",
     "forceUpdate":  false,
-    "updatedAt":  "2027-01-01T08:45:52.1684259Z"
+    "updatedAt":  "2027-01-01T08:53:27.5644073Z"
 }
