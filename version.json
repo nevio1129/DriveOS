@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  19,
-    "latestVersionName":  "1.2.5",
-    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.5-b19/driveos-v1.2.5-b19.apk",
-    "releaseNotes":  "修復直屏編輯模式頂部工具列擠出螢幕、新增編輯模式復原（Undo）、修正 HorizontalPager 頁面間隔、優化 S 1×1 與橫屏新增選單排版、移除 CarPlay/Android Auto 已綁定文字",
+    "latestVersionCode":  20,
+    "latestVersionName":  "1.2.6",
+    "apkUrl":  "https://github.com/nevio1129/DriveOS/releases/download/v1.2.6-b20/driveos-v1.2.6-b20.apk",
+    "releaseNotes":  "優化 App 畫中畫小工具：不再靜默降級全屏、明確顯示 Android 6.0.1 原生小窗限制並引導改用 WebView 畫中畫、新增預設網頁選項（地圖/天氣雷達/搜尋）與縮放支援",
     "forceUpdate":  false,
-    "updatedAt":  "2027-01-01T08:38:57.0785283Z"
+    "updatedAt":  "2027-01-01T08:45:52.1684259Z"
 }
